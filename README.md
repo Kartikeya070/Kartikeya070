@@ -163,9 +163,9 @@ Developed a restaurant website using Django with backend functionalities and dat
 
 # 📫 Connect With Me
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-- Email: yourmail@example.com
+- GitHub: https://github.com/Kartikeya070/Kartikeya070
+- LinkedIn: www.linkedin.com/in/kartikeya-saxena-
+- Email: cvassu6@gmail.com
 
 ---
 
