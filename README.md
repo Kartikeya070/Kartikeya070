@@ -1,4 +1,4 @@
-![logo](https://github.com/Kartikeya070/Kartikeya070/blob/main/VASU1(2.0)_page-0001.jpg)
+(https://github.com/Kartikeya070/Kartikeya070/blob/main/VASU1(2.0)_page-0001.jpg)
 # Hi 👋, I'm Kartikeya Saxena
 
 Aspiring Data analyst | Aspiring Data Engineer |
