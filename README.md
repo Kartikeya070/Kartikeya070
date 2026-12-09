@@ -1,7 +1,7 @@
 ![logo](https://github.com/Kartikeya070/Kartikeya070/blob/main/VASU1(2.0)_page-0001.jpg)
 # Hi 👋, I'm Kartikeya Saxena
 
-### Final Year Computer Science Student | Aspiring Data Engineer | Backend & AI/ML Enthusiast
+Aspiring Data analyst | Aspiring Data Engineer |
 
 Passionate about building scalable real-time data pipelines, distributed systems, and analytics-driven applications using modern data engineering technologies.
 
@@ -9,8 +9,8 @@ Passionate about building scalable real-time data pipelines, distributed systems
 
 # 🚀 About Me
 
-- 🎓 Final Year Computer Science Student
-- 💡 Interested in Data Engineering, Cloud Computing, and AI/ML
+Collecting, storing, cleaning, transforming, and analysing data to uncover meaningful insights.
+- 💡 Interested in Data Engineering, Cloud Computing,
 - ⚡ Building real-time streaming and ETL pipelines using Kafka & PySpark
 - ☁️ Exploring cloud-native data architectures and distributed systems
 - 📊 Familiar with Data Science fundamentals and analytics workflows
